@@ -21,6 +21,7 @@
 
 #### 🔨 My recent Pull Requests
 
+- [fix(gpu): preserve physical workload vendors on mixed hosts](https://github.com/flitai-io/gpuworks/pull/565) on [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) (1 day ago)
 - [feat(agent): add MetaX GPU discovery and monitoring](https://github.com/flitai-io/gpuworks/pull/62) on [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) (2 weeks ago)
 - [[Router][CLI] restore hybrid_history retrieval wiring and advanced_filtering schema parity](https://github.com/vllm-project/semantic-router/pull/1935) on [vllm-project/semantic-router](https://github.com/vllm-project/semantic-router) (6 months ago)
 - [[CLI] add Python validator support for tool_selection plugin ](https://github.com/vllm-project/semantic-router/pull/1916) on [vllm-project/semantic-router](https://github.com/vllm-project/semantic-router) (6 months ago)
@@ -40,4 +41,3 @@
 - [feat(datatypes): implement VectorOp::take](https://github.com/GreptimeTeam/greptimedb/pull/1115) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 years ago)
 - [chore: fix rfc typo](https://github.com/GreptimeTeam/greptimedb/pull/952) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 years ago)
 - [feat: enable caching when using object store](https://github.com/GreptimeTeam/greptimedb/pull/928) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 years ago)
-- [test: run sqlness test in distributed mode](https://github.com/GreptimeTeam/greptimedb/pull/916) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 years ago)
