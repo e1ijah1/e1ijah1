@@ -15,17 +15,17 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) - A ~45 MB MaaS platform: one cluster across public and private clouds, on any mix of accelerators. (1 day ago)
+- [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) - A ~45 MB MaaS platform: one cluster across public and private clouds, on any mix of accelerators. (2 days ago)
 - [vllm-project/semantic-router](https://github.com/vllm-project/semantic-router) - An open, programmable decision layer for models and compute. (6 months ago)
 - [vipshop/cache-dit](https://github.com/vipshop/cache-dit) - A PyTorch-native inference engine with cache, parallelism, quantization and cpu offload for DiTs. (11 months ago)
 
 #### 🔨 My recent Pull Requests
 
-- [feat(metax): grant one verified MXC550 card to a Docker container](https://github.com/flitai-io/gpuworks/pull/849) on [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) (today)
-- [fix(gpu): preserve physical workload vendors on mixed hosts](https://github.com/flitai-io/gpuworks/pull/565) on [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) (6 days ago)
-- [feat(agent): add MetaX GPU discovery and monitoring](https://github.com/flitai-io/gpuworks/pull/62) on [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) (2 weeks ago)
+- [feat(metax): grant one verified MXC550 card to a Docker container](https://github.com/flitai-io/gpuworks/pull/849) on [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) (1 day ago)
+- [fix(gpu): preserve physical workload vendors on mixed hosts](https://github.com/flitai-io/gpuworks/pull/565) on [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) (1 week ago)
+- [feat(agent): add MetaX GPU discovery and monitoring](https://github.com/flitai-io/gpuworks/pull/62) on [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) (3 weeks ago)
 - [[Router][CLI] restore hybrid_history retrieval wiring and advanced_filtering schema parity](https://github.com/vllm-project/semantic-router/pull/1935) on [vllm-project/semantic-router](https://github.com/vllm-project/semantic-router) (6 months ago)
-- [[CLI] add Python validator support for tool_selection plugin ](https://github.com/vllm-project/semantic-router/pull/1916) on [vllm-project/semantic-router](https://github.com/vllm-project/semantic-router) (6 months ago)
+- [[CLI] add Python validator support for tool_selection plugin ](https://github.com/vllm-project/semantic-router/pull/1916) on [vllm-project/semantic-router](https://github.com/vllm-project/semantic-router) (7 months ago)
 - [[Router] Add `EMIT retention` directive to the Routing DSL](https://github.com/vllm-project/semantic-router/pull/1873) on [vllm-project/semantic-router](https://github.com/vllm-project/semantic-router) (7 months ago)
 - [[CLI] Fix host parsing and path rewrite in Envoy config generator](https://github.com/vllm-project/semantic-router/pull/1767) on [vllm-project/semantic-router](https://github.com/vllm-project/semantic-router) (8 months ago)
 - [feat: support cache for LongCat-Image](https://github.com/vipshop/cache-dit/pull/602) on [vipshop/cache-dit](https://github.com/vipshop/cache-dit) (11 months ago)
