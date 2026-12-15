@@ -15,13 +15,13 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) - A ~45 MB MaaS platform: one cluster across public and private clouds, on any mix of accelerators. (3 days ago)
+- [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) - A ~45 MB MaaS platform: one cluster across public and private clouds, on any mix of accelerators. (4 days ago)
 - [vllm-project/semantic-router](https://github.com/vllm-project/semantic-router) - An open, programmable decision layer for models and compute. (6 months ago)
 - [vipshop/cache-dit](https://github.com/vipshop/cache-dit) - A PyTorch-native inference engine with cache, parallelism, quantization and cpu offload for DiTs. (11 months ago)
 
 #### 🔨 My recent Pull Requests
 
-- [feat(metax): grant one verified MXC550 card to a Docker container](https://github.com/flitai-io/gpuworks/pull/849) on [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) (2 days ago)
+- [feat(metax): grant one verified MXC550 card to a Docker container](https://github.com/flitai-io/gpuworks/pull/849) on [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) (3 days ago)
 - [fix(gpu): preserve physical workload vendors on mixed hosts](https://github.com/flitai-io/gpuworks/pull/565) on [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) (1 week ago)
 - [feat(agent): add MetaX GPU discovery and monitoring](https://github.com/flitai-io/gpuworks/pull/62) on [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) (3 weeks ago)
 - [[Router][CLI] restore hybrid_history retrieval wiring and advanced_filtering schema parity](https://github.com/vllm-project/semantic-router/pull/1935) on [vllm-project/semantic-router](https://github.com/vllm-project/semantic-router) (6 months ago)
@@ -29,7 +29,7 @@
 - [[Router] Add `EMIT retention` directive to the Routing DSL](https://github.com/vllm-project/semantic-router/pull/1873) on [vllm-project/semantic-router](https://github.com/vllm-project/semantic-router) (7 months ago)
 - [[CLI] Fix host parsing and path rewrite in Envoy config generator](https://github.com/vllm-project/semantic-router/pull/1767) on [vllm-project/semantic-router](https://github.com/vllm-project/semantic-router) (8 months ago)
 - [feat: support cache for LongCat-Image](https://github.com/vipshop/cache-dit/pull/602) on [vipshop/cache-dit](https://github.com/vipshop/cache-dit) (11 months ago)
-- [[Model] Add LongCat-Image-Edit support](https://github.com/vllm-project/vllm-omni/pull/392) on [vllm-project/vllm-omni](https://github.com/vllm-project/vllm-omni) (11 months ago)
+- [[Model] Add LongCat-Image-Edit support](https://github.com/vllm-project/vllm-omni/pull/392) on [vllm-project/vllm-omni](https://github.com/vllm-project/vllm-omni) (1 year ago)
 - [[Model] Add LongCat-Image support](https://github.com/vllm-project/vllm-omni/pull/291) on [vllm-project/vllm-omni](https://github.com/vllm-project/vllm-omni) (1 year ago)
 - [[Model] [WIP] Add Wan2.1 t2v support](https://github.com/vllm-project/vllm-omni/pull/244) on [vllm-project/vllm-omni](https://github.com/vllm-project/vllm-omni) (1 year ago)
 - [Fix: add missing `get_byt5_text_tokens()`](https://github.com/ModelTC/LightX2V/pull/564) on [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V) (1 year ago)
