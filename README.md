@@ -21,8 +21,8 @@
 
 #### 🔨 My recent Pull Requests
 
-- [fix(iluvatar): find ixsmi in node precheck and agent for single-card Docker deployment](https://github.com/flitai-io/gpuworks/pull/951) on [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) (2 days ago)
-- [feat(metax): grant one verified MXC550 card to a Docker container](https://github.com/flitai-io/gpuworks/pull/849) on [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) (6 days ago)
+- [fix(iluvatar): find ixsmi in node precheck and agent for single-card Docker deployment](https://github.com/flitai-io/gpuworks/pull/951) on [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) (3 days ago)
+- [feat(metax): grant one verified MXC550 card to a Docker container](https://github.com/flitai-io/gpuworks/pull/849) on [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) (1 week ago)
 - [fix(gpu): preserve physical workload vendors on mixed hosts](https://github.com/flitai-io/gpuworks/pull/565) on [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) (1 week ago)
 - [feat(agent): add MetaX GPU discovery and monitoring](https://github.com/flitai-io/gpuworks/pull/62) on [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) (3 weeks ago)
 - [[Router][CLI] restore hybrid_history retrieval wiring and advanced_filtering schema parity](https://github.com/vllm-project/semantic-router/pull/1935) on [vllm-project/semantic-router](https://github.com/vllm-project/semantic-router) (6 months ago)
