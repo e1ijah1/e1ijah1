@@ -15,13 +15,13 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) - A ~45 MB MaaS platform: one cluster across public and private clouds, on any mix of accelerators. (3 days ago)
-- [vllm-project/semantic-router](https://github.com/vllm-project/semantic-router) - An open, programmable decision layer for models and compute. (6 months ago)
+- [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) - A ~45 MB MaaS platform: one cluster across public and private clouds, on any mix of accelerators. (4 days ago)
+- [vllm-project/semantic-router](https://github.com/vllm-project/semantic-router) - An open, programmable decision layer for models and compute. (7 months ago)
 - [vipshop/cache-dit](https://github.com/vipshop/cache-dit) - A PyTorch-native inference engine with cache, parallelism, quantization and cpu offload for DiTs. (1 year ago)
 
 #### 🔨 My recent Pull Requests
 
-- [fix(iluvatar): find ixsmi in node precheck and agent for single-card Docker deployment](https://github.com/flitai-io/gpuworks/pull/951) on [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) (6 days ago)
+- [fix(iluvatar): find ixsmi in node precheck and agent for single-card Docker deployment](https://github.com/flitai-io/gpuworks/pull/951) on [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) (1 week ago)
 - [feat(metax): grant one verified MXC550 card to a Docker container](https://github.com/flitai-io/gpuworks/pull/849) on [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) (1 week ago)
 - [fix(gpu): preserve physical workload vendors on mixed hosts](https://github.com/flitai-io/gpuworks/pull/565) on [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) (2 weeks ago)
 - [feat(agent): add MetaX GPU discovery and monitoring](https://github.com/flitai-io/gpuworks/pull/62) on [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) (1 month ago)
