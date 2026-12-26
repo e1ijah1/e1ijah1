@@ -15,20 +15,20 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [ccf-ai-infra/kernvane](https://github.com/ccf-ai-infra/kernvane) - MetaX (MACA) inference kernels and serving optimizations for vLLM: pinned engine, opt-in Prefill/Decode paths, per-change measurement records. (1 day ago)
-- [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) - A ~45 MB MaaS platform: one cluster across public and private clouds, on any mix of accelerators. (6 days ago)
+- [ccf-ai-infra/kernvane](https://github.com/ccf-ai-infra/kernvane) - MetaX (MACA) inference kernels and serving optimizations for vLLM: pinned engine, opt-in Prefill/Decode paths, per-change measurement records. (2 days ago)
+- [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) - A ~45 MB MaaS platform: one cluster across public and private clouds, on any mix of accelerators. (1 week ago)
 - [vllm-project/semantic-router](https://github.com/vllm-project/semantic-router) - An open, programmable decision layer for models and compute. (7 months ago)
 
 #### 🔨 My recent Pull Requests
 
-- [perf(spec_decode): batch native context KV writes for DFlash/DFlash2 (vllm#72422 port)](https://github.com/ccf-ai-infra/kernvane/pull/104) on [ccf-ai-infra/kernvane](https://github.com/ccf-ai-infra/kernvane) (1 day ago)
-- [perf(spec_decode): add fused Triton ops for DFlash/DFlash2 Qwen3 drafters (vllm#70697 port)](https://github.com/ccf-ai-infra/kernvane/pull/103) on [ccf-ai-infra/kernvane](https://github.com/ccf-ai-infra/kernvane) (1 day ago)
-- [perf(spec_decode): fuse DFlash2 candidate selector edge scoring and sequential walk (vllm#74216 port)](https://github.com/ccf-ai-infra/kernvane/pull/102) on [ccf-ai-infra/kernvane](https://github.com/ccf-ai-infra/kernvane) (1 day ago)
-- [perf(spec_decode): enable draft_lm_head_quantization for DFlash/DFlash2 and guard dflash2_grouped_conv strides (vllm#76398)](https://github.com/ccf-ai-infra/kernvane/pull/101) on [ccf-ai-infra/kernvane](https://github.com/ccf-ai-infra/kernvane) (1 day ago)
-- [fix(spec_decode): honor draft kv_cache_dtype in hybrid block alignment and prevent NVFP4 leak to DFlash (vllm#72096 port)](https://github.com/ccf-ai-infra/kernvane/pull/100) on [ccf-ai-infra/kernvane](https://github.com/ccf-ai-infra/kernvane) (1 day ago)
-- [feat(qwen4_exp): enable dflash/dspark/extract_hidden_states aux hidden states (vllm#72364 port)](https://github.com/ccf-ai-infra/kernvane/pull/95) on [ccf-ai-infra/kernvane](https://github.com/ccf-ai-infra/kernvane) (2 days ago)
+- [perf(spec_decode): batch native context KV writes for DFlash/DFlash2 (vllm#72422 port)](https://github.com/ccf-ai-infra/kernvane/pull/104) on [ccf-ai-infra/kernvane](https://github.com/ccf-ai-infra/kernvane) (2 days ago)
+- [perf(spec_decode): add fused Triton ops for DFlash/DFlash2 Qwen3 drafters (vllm#70697 port)](https://github.com/ccf-ai-infra/kernvane/pull/103) on [ccf-ai-infra/kernvane](https://github.com/ccf-ai-infra/kernvane) (2 days ago)
+- [perf(spec_decode): fuse DFlash2 candidate selector edge scoring and sequential walk (vllm#74216 port)](https://github.com/ccf-ai-infra/kernvane/pull/102) on [ccf-ai-infra/kernvane](https://github.com/ccf-ai-infra/kernvane) (2 days ago)
+- [perf(spec_decode): enable draft_lm_head_quantization for DFlash/DFlash2 and guard dflash2_grouped_conv strides (vllm#76398)](https://github.com/ccf-ai-infra/kernvane/pull/101) on [ccf-ai-infra/kernvane](https://github.com/ccf-ai-infra/kernvane) (2 days ago)
+- [fix(spec_decode): honor draft kv_cache_dtype in hybrid block alignment and prevent NVFP4 leak to DFlash (vllm#72096 port)](https://github.com/ccf-ai-infra/kernvane/pull/100) on [ccf-ai-infra/kernvane](https://github.com/ccf-ai-infra/kernvane) (2 days ago)
+- [feat(qwen4_exp): enable dflash/dspark/extract_hidden_states aux hidden states (vllm#72364 port)](https://github.com/ccf-ai-infra/kernvane/pull/95) on [ccf-ai-infra/kernvane](https://github.com/ccf-ai-infra/kernvane) (3 days ago)
 - [fix(iluvatar): find ixsmi in node precheck and agent for single-card Docker deployment](https://github.com/flitai-io/gpuworks/pull/951) on [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) (1 week ago)
-- [feat(metax): grant one verified MXC550 card to a Docker container](https://github.com/flitai-io/gpuworks/pull/849) on [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) (1 week ago)
+- [feat(metax): grant one verified MXC550 card to a Docker container](https://github.com/flitai-io/gpuworks/pull/849) on [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) (2 weeks ago)
 - [fix(gpu): preserve physical workload vendors on mixed hosts](https://github.com/flitai-io/gpuworks/pull/565) on [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) (2 weeks ago)
 - [feat(agent): add MetaX GPU discovery and monitoring](https://github.com/flitai-io/gpuworks/pull/62) on [flitai-io/gpuworks](https://github.com/flitai-io/gpuworks) (1 month ago)
 - [[Router][CLI] restore hybrid_history retrieval wiring and advanced_filtering schema parity](https://github.com/vllm-project/semantic-router/pull/1935) on [vllm-project/semantic-router](https://github.com/vllm-project/semantic-router) (7 months ago)
